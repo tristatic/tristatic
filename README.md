@@ -6,6 +6,7 @@ I design workflows and digital products that turn AI capabilities into usable, a
 
 ## Selected work
 
+- **Base44 Partner Program** — Created a partner profile showcasing [onlytomas](https://onlytomas.co), an artist website built with Base44. The project demonstrates responsive site design, content architecture and creative direction.
 - **[GM3 Preflight Kit](https://trlstan.com/work/gm3-preflight-kit)** — A structured approach to checking AI-assisted deliverables before acceptance and release.
 - **Music Visual Finishing Engine** — A workflow for planning music visuals, generating previews and checking production readiness, including bilingual lyric presentation.
 - **ArcFrame** — Working methods for versioned decisions, explicit approval boundaries, recoverable project state and evidence-based handoffs.
